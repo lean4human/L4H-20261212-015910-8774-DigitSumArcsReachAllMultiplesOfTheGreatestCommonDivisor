@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-015910-8774-DigitSumArcsReachAllMultiplesOfTheGreatestCommonDivisor",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $s_b(N)$ be the sum of all digits of $N$ in base $b$, including the units digit. Define the set of outgoing digit sum arcs by\n$$\n\\operatorname{Out}(s_b,n)=\\{u\\in\\mathbb{Z}_{>0}:\\exists N\\in\\mathbb{Z}_{>0},\\ n\\mid N\\text{ and }s_b(N)=u\\}.\n$$\nDetermine exactly when\n$$\n\\operatorname{Out}(s_b,n)=\\{u\\in\\mathbb{Z}_{>0}:d\\mid u\\}.\n$$\nTheorem 3 of the paper covers $d=1$. Question 1 asks for a necessary and sufficient condition in the remaining case $d>1$.\n\nProve that the equality holds if and only if there are integers $e_1,\\ldots,e_d$ in the range $0\\le e_i<n$ such that\n$$\nn\\mid \\sum_{i=1}^d b^{e_i}.\n$$\nThe exponents may repeat. The Lean target states both directions for every admissible pair $(b,n)$, including $d=1$.\n\nTheorems 1 and 2 show that $s_b(n)\\mid d$ is sufficient for the equality. The authors also ask whether it is necessary. The pair $b=10$ and $n=6$ gives a counterexample. Here $d=3$ and $s_{10}(6)=6$. The multiple $12$ of $6$ has digit sum $3$. Concatenating copies of its decimal expansion gives witnesses for all positive multiples of $3$, and Theorem 1 gives the reverse inclusion.",
+          "title": "When outgoing digit sum arcs reach every positive multiple of the greatest common divisor",
+          "value": "The criterion determines when every positive multiple of the greatest common divisor occurs as the digit sum of a positive multiple of the starting vertex. It gives a finite test for the full equality."
+        },
+        "zh": {
+          "statement": "以 $s_b(N)$ 表示 $N$ 的 $b$ 进制各位数字之和，其中包括个位。定义数位和出弧的终点集合\n$$\n\\operatorname{Out}(s_b,n)=\\{u\\in\\mathbb{Z}_{>0}:\\exists N\\in\\mathbb{Z}_{>0},\\ n\\mid N\\text{ 且 }s_b(N)=u\\}.\n$$\n确定下列等式何时成立。\n$$\n\\operatorname{Out}(s_b,n)=\\{u\\in\\mathbb{Z}_{>0}:d\\mid u\\}.\n$$\n论文的定理 3 已给出 $d=1$ 时的判据。第 1 问要求找出 $d>1$ 时的充要条件。\n\n证明该等式成立当且仅当存在满足 $0\\le e_i<n$ 的整数 $e_1,\\ldots,e_d$，使得\n$$\nn\\mid \\sum_{i=1}^d b^{e_i}.\n$$\n这些指数允许重复。Lean 目标对所有满足假设的 $(b,n)$ 断言两个方向，其中包括 $d=1$。\n\n定理 1 和定理 2 表明 $s_b(n)\\mid d$ 是该等式的充分条件。作者还问它是否为必要条件。$b=10$、$n=6$ 给出反例。此时 $d=3$，而 $s_{10}(6)=6$。$6$ 的倍数 $12$ 的数位和为 $3$，重复拼接其十进制数字可为每个正的 $3$ 的倍数给出见证，反向包含关系由定理 1 给出。",
+          "title": "数位和出弧何时到达最大公因数的每个正倍数",
+          "value": "这个判据确定最大公因数的每个正倍数何时都能成为起点某个正倍数的数位和。它把出弧集合的精确等式化为有限检验。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Phakhinkon Napp Phunphayap",
+          "Passawan Noppakaew",
+          "Prapanpong Pongsriiam"
+        ],
+        "locator": "Page ten, Section Three, Question One, on equality in the digit sum arc inclusion.",
+        "path": "README.md",
+        "prior_credit": "The three authors posed Question One. Their First Theorem proves the divisibility restriction. Their Second Theorem makes divisibility of the greatest common divisor by the digit sum sufficient for equality, and their Third Theorem classifies equality when the greatest common divisor is one. The bounded exponent criterion is the formulation used for the Lean target.",
+        "revision": "d0a1744f806c1dc1b44823e42bfb370d55883a00",
+        "sha256": "1bff6526a77531d4ec4a329accab2696c6388563ad6a6bf74b2dbb990f6e8683"
+      },
+      "state": "preparing",
+      "target_digest": "b9f79a7cb9a486676561a9d9ed78f1155d201a535fd4d5d487a796e0d7e3c305"
+    }
+  }
 }
