@@ -24,6 +24,30 @@
           "value": "这个判据确定最大公因数的每个正倍数何时都能成为起点某个正倍数的数位和。它把出弧集合的精确等式化为有限检验。"
         }
       },
+      "review": {
+        "boundary_cases": "With starting vertex one, the greatest common divisor is one and exponent zero is available. Base two also has greatest common divisor one. For greatest common divisor greater than one, the paper exhibits both strict inclusion and equality.",
+        "correspondence": {
+          "conclusion": "Equality of the two positive-endpoint sets is equivalent to the existence of a list of bounded exponents whose corresponding powers have sum divisible by the starting vertex.",
+          "correspondence": "The right-hand side is a finite numerical condition on the two parameters, answering the form of classification requested in the paper. The frozen target claims both directions for every allowed pair.",
+          "definitions": "The paper defines arcs through positive witnessing multiples in Section One. The frozen digit sum includes the units digit, as shown by the examples on page three and the exponent-one specialization on page eleven.",
+          "hypotheses": "The base is an integer at least two and the starting vertex is an integer at least one. The endpoints and the witnessing multiples are positive, and the greatest common divisor uses the base minus one and the starting vertex.",
+          "reviewer": "site-review-iutn4n7x_yBb4YvPqID2CbMTIW4ZdwekUJQ0CwmJj18",
+          "scope": "The main equality question is the frozen proof obligation. The final sentence of Question One asks a separate necessity question, whose decimal counterexample is recorded as explanatory context. The coprime case is already classified by Theorem Three.",
+          "source_statement": "Page ten of the first arXiv version, Section Three, Question One and its Equation Ten, ask for a necessary and sufficient condition for equality in the divisibility restriction on outgoing digit-sum endpoints."
+        },
+        "dependencies": "The target imports Mathlib for natural digit lists, greatest common divisors, sets, divisibility and finite sums. It contains no Trureturing dependency. The original arc definition and the first three theorems explain the literature context.",
+        "domains": "The base, starting vertex, endpoints and witnesses use natural numbers with the indicated lower bounds. Finite index types express the exponent count and the range including zero, with no distinctness restriction.",
+        "evidence": {
+          "audit_sha256": "12d62d3ae3fa6706ac1c712acff36b7ae883ffbcd808edc383ec4add777d856a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ae4c01cd67bde5bf0297ca4ebb54e875aeb19bfe437dd11cd7ea8fafa84e3268"
+        },
+        "nonvacuity": "Decimal starting vertices three and thirty-three from the paper give opposite equality outcomes at the same greatest common divisor of three. Each case has an admissible base and a positive starting vertex.",
+        "preparer": "site-publication-d0a1744f806c1dc1b44823e42bfb370d55883a00",
+        "reviewer": "site-review-iutn4n7x_yBb4YvPqID2CbMTIW4ZdwekUJQ0CwmJj18",
+        "source_sha256": "1bff6526a77531d4ec4a329accab2696c6388563ad6a6bf74b2dbb990f6e8683",
+        "target_digest": "b9f79a7cb9a486676561a9d9ed78f1155d201a535fd4d5d487a796e0d7e3c305"
+      },
       "source": {
         "authors": [
           "Phakhinkon Napp Phunphayap",
@@ -36,7 +60,7 @@
         "revision": "d0a1744f806c1dc1b44823e42bfb370d55883a00",
         "sha256": "1bff6526a77531d4ec4a329accab2696c6388563ad6a6bf74b2dbb990f6e8683"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b9f79a7cb9a486676561a9d9ed78f1155d201a535fd4d5d487a796e0d7e3c305"
     }
   }

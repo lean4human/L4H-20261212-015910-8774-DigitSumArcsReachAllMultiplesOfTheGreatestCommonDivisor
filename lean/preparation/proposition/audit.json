@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Base two and starting vertex one are allowed. In either case the greatest common divisor is one.",
+      "clause": "parameters",
+      "conclusion": "These binders govern both sides of the equivalence, so the conclusion applies to every admissible base and starting vertex.",
+      "definitions": "The greatest common divisor is taken of the base minus one and of the starting vertex, in the order displayed in the source.",
+      "dependencies": "Mathlib natural numbers, their order and their greatest common divisor give the domains and arithmetic of this clause.",
+      "hypotheses": "The lower bounds on the base and starting vertex agree with the paper. They also ensure that natural subtraction of one agrees with integer subtraction.",
+      "nonvacuity": "The admissible decimal starting vertices three and thirty-three show that the parameter domain also contains pairs whose greatest common divisor is larger than one.",
+      "quantifiers": "Both parameters are universally quantified, with the same implications for their lower bounds as in the frozen assumptions.",
+      "scope_and_credit": "The hypotheses and the greatest common divisor come from the opening sentence of Question One in the first arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is excluded both as an endpoint and as a witness. Exponent zero represents the units place and is part of the positional expansion.",
+      "clause": "outgoing-endpoints",
+      "conclusion": "Membership holds exactly when the endpoint is positive and a suitable witness exists with digit sum equal to that endpoint.",
+      "definitions": "The sum of the list of base digits includes the units digit. The arc starts at the divisor and ends at that sum.",
+      "dependencies": "The arc definition on page two and the worked digit-sum examples on page three support the use of the Mathlib digit list and its sum.",
+      "hypotheses": "The witness must be a positive multiple of the starting vertex. The base lower bound supplies the ordinary positional digit convention.",
+      "nonvacuity": "In decimal, twelve is a positive multiple of six and its digit sum is three, giving a concrete outgoing endpoint.",
+      "quantifiers": "The endpoint varies over natural numbers and must be positive. For each such endpoint, the witnessing number is existentially quantified and positive.",
+      "scope_and_credit": "The original graph and digit-sum definitions are due to the three paper authors. The page three display omits the units digit, which the examples and Question Ten confirm should be included.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the greatest common divisor is one, the right-hand side is the set of all positive naturals, the case covered by Theorem Three.",
+      "clause": "set-equality",
+      "conclusion": "This is precisely the equality asked about in Equation Ten, and it is the left-hand side of the frozen equivalence.",
+      "definitions": "The set on the right is the set of positive endpoints divisible by the fixed greatest common divisor.",
+      "dependencies": "Theorem One supplies the containment from outgoing endpoints into positive multiples. The classification addresses when the reverse containment also holds.",
+      "hypotheses": "The shared parameter bounds and the greatest common divisor from the preceding clause apply to the set equality.",
+      "nonvacuity": "Examples Four and Five use decimal starting vertices thirty-three and three and exhibit strict inclusion and equality respectively.",
+      "quantifiers": "The two sets are compared at every natural-number endpoint. Both membership predicates exclude zero, and the equality includes both directions of inclusion.",
+      "scope_and_credit": "Equation Ten and both examples belong to the original authors. Question Three concerns density and an infinite difference set and has a separate registration.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At starting vertex one the only possible exponent value is zero. At greatest common divisor one the test reduces to divisibility of a single power.",
+      "clause": "bounded-power-criterion",
+      "conclusion": "The starting vertex divides the sum of the indicated powers of the base. The biconditional makes the test both necessary and sufficient for the set equality.",
+      "definitions": "Indices are counted exactly once by the finite sum. The function may take the same value at several indices, so the powers can repeat.",
+      "dependencies": "The correspondence uses Mathlib finite types and finite sums. The finite condition is expressed entirely using the base, the starting vertex and their specified greatest common divisor.",
+      "hypotheses": "The exponent range includes zero, excludes the starting vertex and is chosen separately for each admissible parameter pair.",
+      "nonvacuity": "In decimal at starting vertex six, exponents zero, zero and one yield the sum twelve and show that allowing repeated exponents has mathematical content.",
+      "quantifiers": "There exists a function from the finite index set of size equal to the greatest common divisor to the finite range of exponents below the starting vertex.",
+      "scope_and_credit": "This criterion is the formalization adopted to answer the classification in Question One. The paper poses the classification and gives the coprime case and a separate sufficient condition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ae4c01cd67bde5bf0297ca4ebb54e875aeb19bfe437dd11cd7ea8fafa84e3268",
+  "repository": "lean4human/L4H-20261212-015910-8774-DigitSumArcsReachAllMultiplesOfTheGreatestCommonDivisor",
+  "reviewer_operation": "site-review-iutn4n7x_yBb4YvPqID2CbMTIW4ZdwekUJQ0CwmJj18",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen target covers the main classification in Question One. It quantifies over the base and starting vertex with the original bounds, uses the positive-witness arc definition and the complete base digit sum, and states both directions between the equality of positive endpoint sets and a finite condition on the two parameters. The case of greatest common divisor one agrees with the distinction made in the paper and is included in the quantified statement. The final sentence of Question One is a separately phrased necessity question. The manuscript answers it with the decimal starting vertex six as context, while the proof obligation covers the main classification.",
+  "source_digest": "1bff6526a77531d4ec4a329accab2696c6388563ad6a6bf74b2dbb990f6e8683",
+  "target_id": "proposition"
+}
